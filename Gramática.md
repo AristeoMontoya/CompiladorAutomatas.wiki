@@ -1,4 +1,3 @@
-# Gramática del proyecto
 ```
 class_declaration = < modifier > "class" identifier "{" < field_declaration > < statement > "}"
 
